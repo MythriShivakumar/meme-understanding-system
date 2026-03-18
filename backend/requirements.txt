@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+openai
+easyocr
+faiss-cpu
+numpy
+pydantic
+pydantic-settings
+python-dotenv
+requests
+aiohttp
+pytest
+ollama
+sentence-transformers
